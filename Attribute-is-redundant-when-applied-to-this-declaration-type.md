@@ -1,0 +1,5 @@
+Unity ships with a number of attributes, such as `SerializeField`, `CustomEditor`, `ExecuteInEditMode` and more that do not provide any [`AttributeTargets`](https://msdn.microsoft.com/en-us/library/system.attributetargets(v=vs.110).aspx). Technically, these attributes can be applied to any declaration - class, method, field, property and so on, and the code will still compile. However, these attributes are only used when applied to a specific target declaration, and are silently ignored on other declaration types.
+
+For example, it can be a fairly common mistake to apply the `SerializeField` attribute to a property - this will not do anything, and the mistake will only be discovered at runtime, if at all.
+
+This inspection will highlight these attributes as dead code when they are applied to an incorrect target type, with an <kbd>Alt</kbd>+<kbd>Enter</kbd> quick fix to remove redundant attributes.
