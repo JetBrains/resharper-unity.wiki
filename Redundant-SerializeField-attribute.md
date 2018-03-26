@@ -1,0 +1,1 @@
+If a field has both `[SerializeField]` and `[NonSerialized]` attributes, Unity will ignore the `[SerializeField]` attribute. This attribute will highlight the `[SerializeField]` attribute as redundant if both attributes are specified. It also provides an <kbd>Alt</kbd>+<kbd>Enter</kbd> quick fix to remove the redundant attribute.
