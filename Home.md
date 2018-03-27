@@ -4,6 +4,9 @@ Unity support ships with several inspections designed to help you find issues wi
 
 Note that these pages can be navigated to from the <kbd>Alt</kbd>+<kbd>Enter</kbd> menu, under the "Inspection: …" sub menu, there will be a menu item "Why is Rider suggesting this?" or "Why is ReSharper suggesting this?". Selecting this item will navigate to the appropriate page in the list below.
 
+<img src="https://raw.githubusercontent.com/JetBrains/resharper-unity/cbc85088bb5cf3065f92c87e68ced2b7335c3cd1/docs/why_is_rider_suggesting_this.png" width="735" alt="Showing the 'Why is Rider suggesting this?' menu item">
+
+
 | Inspection                                                                                          | Default severity |
 |-----------------------------------------------------------------------------------------------------|------------------|
 | [[Attribute is redundant when applied to this declaration type]]                                    | Dead code        |
