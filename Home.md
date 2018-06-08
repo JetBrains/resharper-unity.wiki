@@ -7,13 +7,15 @@ Note that these pages can be navigated to from the <kbd>Alt</kbd>+<kbd>Enter</kb
 <img src="https://raw.githubusercontent.com/JetBrains/resharper-unity/cbc85088bb5cf3065f92c87e68ced2b7335c3cd1/docs/why_is_rider_suggesting_this.png" width="735" alt="Showing the 'Why is Rider suggesting this?' menu item">
 
 
-| Inspection                                                                                          | Default severity |
-|-----------------------------------------------------------------------------------------------------|------------------|
-| [[Attribute is redundant when applied to this declaration type]]                                    | Dead code        |
-| [[MonoBehaviors must be instantiated with GameObject.AddComponent instead of new]]                  | Warning          |
-| [[Possible unintended bypass of lifetime check of underlying Unity engine object]]                  | Warning          |
-| [[Redundant InitializeOnLoad attribute]]                                                            | Warning          |
-| [[Redundant SerializeField attribute]]                                                              | Dead code        |
-| [[Redundant Unity event function]]                                                                  | Dead code        |
-| [[ScriptableObjects must be instantiated with ScriptableObject.CreateInstance instead of new]]      | Warning          |
-| [[Use CompareTag instead of explicit string comparison]]                                            | Warning          |
+| Inspection                                                                                          | Default severity | First introduced |
+|-----------------------------------------------------------------------------------------------------|------------------|------------------|
+| [[Attribute is redundant when applied to this declaration type]]                                    | Dead code        |                  |
+| [[MonoBehaviors must be instantiated with GameObject.AddComponent instead of new]]                  | Warning          |                  |
+| [[Possible mis-application of 'FormerlySerializedAs' attribute to multiple fields]]                 | Warning          | 2018.2           |
+| [[Possible unintended bypass of lifetime check of underlying Unity engine object]]                  | Warning          |                  |
+| [[Redundant 'FormerlySerializedAs' attribute]]                                                      | Dead code        | 2018.2           |
+| [[Redundant 'InitializeOnLoad' attribute]]                                                          | Dead code        |                  |
+| [[Redundant 'SerializeField' attribute]]                                                            | Dead code        |                  |
+| [[Redundant Unity event function]]                                                                  | Dead code        |                  |
+| [[ScriptableObjects must be instantiated with ScriptableObject.CreateInstance instead of new]]      | Warning          |                  |
+| [[Use CompareTag instead of explicit string comparison]]                                            | Warning          |                  |
