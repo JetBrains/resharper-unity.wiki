@@ -9,3 +9,7 @@ This inspection will highlight redundant usages of the attribute, and provides a
     [FormerlySerializedAs("position")]
     public int position;
     ```
+
+See the [documentation for `FormerlySerializedAsAttribute`](https://docs.unity3d.com/ScriptReference/Serialization.FormerlySerializedAsAttribute.html) and also the [Unity blog post announcing the feature](https://blogs.unity3d.com/2015/02/03/renaming-serialized-fields/).
+
+This inspection was first added in Rider/ReSharper 2018.2.
