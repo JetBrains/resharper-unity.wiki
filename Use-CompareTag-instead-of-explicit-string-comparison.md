@@ -6,7 +6,7 @@ This inspection will highlight an explicit string comparison to `tag`, such as:
 if (gameObject.tag == "Tank")
 ```
 
-It also provides an <kbd>Alt</kbd>+<kbd>Enter</kbd> quick fix to convert this comparison into a call to `CompareTag(string)`, which avoids the memory allocation:
+It also provides an <kbd>Alt</kbd>+<kbd>Enter</kbd> quick fix to convert this comparison into a call to `CompareTag(string)`, which is a native Unity engine method call and so avoids the memory allocation:
 
 ```cs
 if (gameObject.CompareTag("Tank"))
