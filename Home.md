@@ -10,6 +10,7 @@ Note that these pages can be navigated to from the <kbd>Alt</kbd>+<kbd>Enter</kb
 | Inspection                                                                                          | Default severity | First introduced |
 |-----------------------------------------------------------------------------------------------------|------------------|------------------|
 | [[Attribute is redundant when applied to this declaration type]]                                    | Dead code        |                  |
+| [[Camera.main is inefficient in frequently called methods]]                                         | Warning          | 2018.2           |
 | [[MonoBehaviors must be instantiated with GameObject.AddComponent instead of new]]                  | Warning          |                  |
 | [Possible mis-application of 'FormerlySerializedAs' attribute to multiple fields](https://github.com/JetBrains/resharper-unity/wiki/Possible-mis-application-of-FormerlySerializedAs-attribute-to-multiple-fields) | Warning          | 2018.2           |
 | [[Possible unintended bypass of lifetime check of underlying Unity engine object]]                  | Warning          |                  |
