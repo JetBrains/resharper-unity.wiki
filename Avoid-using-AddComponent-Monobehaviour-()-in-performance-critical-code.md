@@ -4,4 +4,4 @@ Invocation of `AddComponent` with MonoBehaviour as type parameter is costly, esp
 3. Messaging and updating components
 4. Running awake code for new script.
 
-This inspection will highlight invocation of this method in performance critical context with an <kbd>Alt</kbd>+<kbd>Enter</kbd> context action to move the invocation inside `Awake` or `Start` method and introduce private field which will store result of invocation inside class. This field will be substitute for each usages of `AddComponent` result
+This inspection will highlight invocation of this method in performance critical context with an <kbd>Alt</kbd>+<kbd>Enter</kbd> context action to move the invocation inside `Awake` or `Start` method and introduce private field which will store result of invocation inside class. This field will be substituted instead of each usages of `AddComponent` result
