@@ -1,0 +1,7 @@
+Invocation of `AddComponent` with MonoBehaviour as type parameter is costly, especially for performance critical code like `Update`, `FixedUpdate`, etc due the following reasons: 
+1. Finding the script in the cache by name or generating the cache object
+2. Allocating the required Monobehaviour memory
+3. Messaging and updating components
+4. Running awake code for new script.
+
+This inspection will highlight invocation of this method in performance critical context with an <kbd>Alt</kbd>+<kbd>Enter</kbd> context action to move the invocation inside `Awake` or `Start` method and introduce private field which will store result of invocation inside class. This field will be substitute for each usages of `AddComponent` result
