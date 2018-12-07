@@ -1,7 +1,7 @@
 # Performance critical context
 Unity methods like `Update`, `LaterUpdate`, `FixedUpdate`, etc are called each frame, so these methods can affect performance of your game.
 
-Rider will highlight these methods and each method which is reachable from them via line markers on gutter (you can disable it in Unity plugin settings, also you can change color for highlighting in our common settings). Together these methods make up the performance critical context. Highlightings will help you to understand that you should be careful when writing code and try not to invoke costly methods inside performance critical context. 
+Rider will highlight these methods and each method which is reachable from them via line markers on gutter (you can disable it in Unity plugin settings, also you can change color for highlighting in our common settings). Together these methods make up the `performance critical context`. Highlightings will help you to understand that you should be careful when writing code and try not to invoke costly methods inside `performance critical context`. 
 
 
 # Costly methods
