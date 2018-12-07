@@ -1,4 +1,4 @@
-`Find` methods has very expensive CPU runtime cost, so avoid using these methods inside [`performance critical context`]:
+`Find` methods has very expensive CPU runtime cost, so avoid using these methods inside [`performance critical context`](https://github.com/JetBrains/resharper-unity/wiki/Performance-critical-context-and-costly-methods):
 
 * [`Find`](https://docs.unity3d.com/ScriptReference/GameObject.Find.html)
 * [`Transform.Find`](https://docs.unity3d.com/ScriptReference/Transform.Find.html)
