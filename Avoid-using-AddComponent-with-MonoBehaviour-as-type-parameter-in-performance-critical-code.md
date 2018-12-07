@@ -1,4 +1,4 @@
-Invocation of `AddComponent` with MonoBehaviour as type parameter is costly, especially in [performance critical context](https://github.com/JetBrains/resharper-unity/wiki/Performance-critical-context-and-costly-methods) due the following reasons: 
+Invocation of `AddComponent` with MonoBehaviour as type parameter is costly, especially in [performance critical context](https://github.com/JetBrains/resharper-unity/wiki/Performance-critical-context-and-costly-methods) due to the following reasons: 
 1. Finding the script in the cache by name or generating the cache object
 2. Allocating the required Monobehaviour memory
 3. Messaging and updating components
