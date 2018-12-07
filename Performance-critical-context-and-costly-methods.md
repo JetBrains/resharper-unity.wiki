@@ -12,6 +12,6 @@ Rider will highlight well-known costly methods in performance critical context:
 3. [Invocation](https://github.com/JetBrains/resharper-unity/wiki/Avoid-usage-of-GetComponent-methods-in-performance-critical-context) of `GetComponent` methods
 4. [String based method invocation](https://github.com/JetBrains/resharper-unity/wiki/Avoid-using-string-based-Method-Invocation)
 5. [`Camera.Main`](https://github.com/JetBrains/resharper-unity/wiki/Camera.main-is-inefficient-in-frequently-called-methods) usage
-6. [Null comparisons]() against `UnityEngine.Object` subclasses
+6. [Null comparisons](https://github.com/JetBrains/resharper-unity/wiki/_new) against `UnityEngine.Object` subclasses
 
 Also, Rider will highlight method as costly if any costly invocation is reachable from the method.
