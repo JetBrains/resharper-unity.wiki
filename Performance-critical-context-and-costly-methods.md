@@ -9,7 +9,7 @@ Rider will highlight these methods and each method which is reachable from them 
 Rider will highlight well-known costly methods in performance critical context:
 1. `AddComponent<MonoBehaviour>` [invocation](https://github.com/JetBrains/resharper-unity/wiki/Avoid-using-AddComponent-with-MonoBehaviour-as-type-parameter-in-performance-critical-code)
 2. [Invocation](https://github.com/JetBrains/resharper-unity/wiki/Avoid-usage-of-Find-methods-in-performance-critical-context) of `Find` methods
-3. [Invocation]() of `GetComponent` methods
+3. [Invocation](https://github.com/JetBrains/resharper-unity/wiki/Avoid-usage-of-GetComponent-methods-in-performance-critical-context) of `GetComponent` methods
 4. [String based method invocation]()
 5. [`Camera.Main`](https://github.com/JetBrains/resharper-unity/wiki/Camera.main-is-inefficient-in-frequently-called-methods) usage
 6. [Null comparisons]() against `UnityEngine.Object` subclasses
