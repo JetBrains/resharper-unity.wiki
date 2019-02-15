@@ -1,6 +1,5 @@
-Accessing properties of `Unity` components results in unnecessary native to managed indirection and method call overhead. Cache result on first access, manipulate and apply once for saving performance.
+Many Unity components expose data from the native part of the engine as properties, such as [`Transform.localPosition`](https://docs.unity3d.com/ScriptReference/Transform-localPosition.html). Accessing these properties requires a transition into native code, which can be expensive. It is recommended to cache the property value in a local variable on first use, and use the variable for subsequent accesses. This will reduce the overhead of unnecessary transitions to native code.
 
-This inspection will highlight repetitive property access and provide quick fix (<kbd>Alt</kbd>+<kbd>Enter</kbd>) which will cache result on first access into local variable, replace all usage of first access and apply result for property.
+This inspection will highlight repeated property access and provide an <kbd>Alt</kbd>+<kbd>Enter</kbd> Quick Fix to introduce a local variable, assign it the value of the property and replace subsequent property accesses with the local variable. The inspection will only replace usages up to the point that the property is set a new value, or a related property is set (e.g. [`Transform.position`](https://docs.unity3d.com/ScriptReference/Transform-position.html) and [`Transform.localPosition`](https://docs.unity3d.com/ScriptReference/Transform-localPosition.html) are related).
 
-### History:
-* This inspection was first added in Rider/ReSharper 2018.3
+This inspection was first added in Rider/ReSharper 2018.3
