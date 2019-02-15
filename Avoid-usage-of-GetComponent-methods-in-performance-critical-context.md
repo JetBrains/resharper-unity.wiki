@@ -1,15 +1,16 @@
-`GetComponent` methods allocates memory, so usages of these methods inside [`performance critical context`](https://github.com/JetBrains/resharper-unity/wiki/Performance-critical-context-and-costly-methods) will lead to regular per frame allocations which will affect performance. Also, some of these methods has expensive CPU runtime cost.
+The various different `GetComponent` methods will return a component attached to the `GameObject`, if available. This lookup will return all components, or filter by type, and can walk the transform hierarchy. These methods can allocate memory, and have a high lookup cost, and should be avoided inside a [_performance critical context_](https://github.com/JetBrains/resharper-unity/wiki/Performance-critical-context-and-costly-methods) or risk per-frame allocations and poor performance.
 
-* [`GetComponent`](https://docs.unity3d.com/ScriptReference/GameObject.GetComponent.html)
-* [`GetComponentInChildren`](https://docs.unity3d.com/ScriptReference/Component.GetComponentInChildren.html)
-* [`GetComponentInParent`](https://docs.unity3d.com/ScriptReference/Component.GetComponentInParent.html)
-* [`GetComponents`](https://docs.unity3d.com/ScriptReference/GameObject.GetComponents.html)
-* [`GetComponentsInChildren`](https://docs.unity3d.com/ScriptReference/Component.GetComponentsInChildren.html)
-* [`GetComponentsInParent`](https://docs.unity3d.com/ScriptReference/GameObject.GetComponentsInParent.html)
+* [`GameObject.GetComponent`](https://docs.unity3d.com/ScriptReference/GameObject.GetComponent.html)
+* [`GameObject.GetComponents`](https://docs.unity3d.com/ScriptReference/GameObject.GetComponents.html)
+* [`GameObject.GetComponentsInParent`](https://docs.unity3d.com/ScriptReference/GameObject.GetComponentsInParent.html)
+* [`Component.GetComponent`](https://docs.unity3d.com/ScriptReference/Component.GetComponent.html)
+* [`Component.GetComponents`](https://docs.unity3d.com/ScriptReference/Component.GetComponents.html)
+* [`Component.GetComponentInChildren`](https://docs.unity3d.com/ScriptReference/Component.GetComponentInChildren.html)
+* [`Component.GetComponentInParent`](https://docs.unity3d.com/ScriptReference/Component.GetComponentInParent.html)
+* [`Component.GetComponentsInChildren`](https://docs.unity3d.com/ScriptReference/Component.GetComponentsInChildren.html)
 
-Call in `Start` and cache results when possible or use direct reference. Alternatively some of these functions like `GameObject.GetComponentsInChildren` allows for users to provide a list to store results in, this allows for reuse to remove per frame allocations. 
+It is recommended to move the call to `Start` and cache the results, or to use a direct reference. Some functions such as `GameObject.GetComponentsInChildren` allow for providing a list to store results, which can remove the per-frame allocations, but the performance of lookup is still high, so only use this if lookup is unavoidable.
 
-Each usage in `performance critical context` will be highlighted. Context actions for caching result in `Start` or `Awake` are available in <kbd>Alt</kbd>+<kbd>Enter</kbd> 
+This inspection will add a performance indicator highlight to a method call inside a performance critical context. It will also provide <kbd>Alt</kbd>+<kbd>Enter</kbd> context actions to move the call to `Start` or `Awake` and introduce a field to hold the cached result.
 
-### History:
-* This inspection was first added in Rider/ReSharper 2018.3
+This inspection was first added in Rider/ReSharper 2018.3
