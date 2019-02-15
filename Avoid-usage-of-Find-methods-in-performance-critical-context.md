@@ -14,4 +14,6 @@ This inspection will add a performance indicator highlight to each method call, 
 
 The inspection also adds <kbd>Alt</kbd>+<kbd>Enter</kbd> context actions to move the find method call to `Start` or `Awake`, introducing a field to cache the return value. Please be aware that this can change the semantics of your code, as the object will be found at a different time, and will not be updated as your game progresses.
 
+Care should also be taken to avoid a null check followed by a find, as this can result in searching every frame for something that does not exist.
+
 This inspection was first added in Rider/ReSharper 2018.3
