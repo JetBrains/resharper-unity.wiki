@@ -1,16 +1,17 @@
-`Find` methods has very expensive CPU runtime cost, so avoid using these methods inside [`performance critical context`](https://github.com/JetBrains/resharper-unity/wiki/Performance-critical-context-and-costly-methods):
+Unity provides a number of methods to find other game objects, components and transforms. These are usually found by name, or tag or type, and the lookup cost can be very high. These methods should be avoided inside a [_performance critical context_](https://github.com/JetBrains/resharper-unity/wiki/Performance-critical-context-and-costly-methods):
 
-* [`Find`](https://docs.unity3d.com/ScriptReference/GameObject.Find.html)
 * [`Transform.Find`](https://docs.unity3d.com/ScriptReference/Transform.Find.html)
-* [`FindGameObjectsWithTag`](https://docs.unity3d.com/ScriptReference/GameObject.FindGameObjectWithTag.html)
-* [`FindGameObjectWithTag`](https://docs.unity3d.com/ScriptReference/GameObject.FindGameObjectsWithTag.html)
-* [`FindWithTag`](https://docs.unity3d.com/ScriptReference/GameObject.FindWithTag.html)
-* [`FindObjectOfType`](https://docs.unity3d.com/ScriptReference/Object.FindObjectOfType.html)
-* [`FindObjectsOfType`](https://docs.unity3d.com/ScriptReference/Object.FindObjectsOfType.html)
-* [`FindObjectsOfTypeAll`](https://docs.unity3d.com/ScriptReference/Resources.FindObjectsOfTypeAll.html)
-* [`FindObjectsOfTypeIncludingAssets`](https://docs.unity3d.com/ScriptReference/Object.FindObjectsOfTypeIncludingAssets.html)
+* [`GameObject.Find`](https://docs.unity3d.com/ScriptReference/GameObject.Find.html)
+* [`GameObject.FindGameObjectWithTag`](https://docs.unity3d.com/ScriptReference/GameObject.FindGameObjectsWithTag.html)
+* [`GameObject.FindGameObjectsWithTag`](https://docs.unity3d.com/ScriptReference/GameObject.FindGameObjectWithTag.html)
+* [`GameObject.FindWithTag`](https://docs.unity3d.com/ScriptReference/GameObject.FindWithTag.html)
+* [`Object.FindObjectOfType`](https://docs.unity3d.com/ScriptReference/Object.FindObjectOfType.html)
+* [`Object.FindObjectsOfType`](https://docs.unity3d.com/ScriptReference/Object.FindObjectsOfType.html)
+* [`Object.FindObjectsOfTypeIncludingAssets`](https://docs.unity3d.com/ScriptReference/Object.FindObjectsOfTypeIncludingAssets.html)
+* [`Resources.FindObjectsOfTypeAll`](https://docs.unity3d.com/ScriptReference/Resources.FindObjectsOfTypeAll.html)
 
-Each usage in `performance critical context` will be highlighted. Context actions for caching result in  `Start` or `Awake` are available in <kbd>Alt</kbd>+<kbd>Enter</kbd> 
+This inspection will add a performance indicator highlight to each method call, when made inside a performance critical context. It will also mark the _calling_ method as expensive, and any usages of the calling method will also receive a performance indicator highlight. 
 
-### History:
-* This inspection was first added in Rider/ReSharper 2018.3
+The inspection also adds <kbd>Alt</kbd>+<kbd>Enter</kbd> context actions to move the find method call to `Start` or `Awake`, introducing a field to cache the return value. Please be aware that this can change the semantics of your code, as the object will be found at a different time, and will not be updated as your game progresses.
+
+This inspection was first added in Rider/ReSharper 2018.3
