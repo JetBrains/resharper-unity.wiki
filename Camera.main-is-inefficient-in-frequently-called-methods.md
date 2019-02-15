@@ -5,5 +5,5 @@ This inpection also provide context actions via <kbd>Alt</kbd>+<kbd>Enter</kbd> 
 See the [documentation for `Camera.main`](https://docs.unity3d.com/ScriptReference/Camera-main.html) and also th support document ["Camera.main is slow"](https://support.unity3d.com/hc/en-us/articles/115000227183-Camera-main-is-slow).
 
 ### History:
-* This inspection was updated in Rider/ReSharper 2018.3 (as part of [`performance critical context`](https://github.com/JetBrains/resharper-unity/wiki/Performance-critical-context-and-costly-methods))
+* This inspection was converted into a performance indicator in Rider/ReSharper 2018.3 (as part of [`performance critical context`](https://github.com/JetBrains/resharper-unity/wiki/Performance-critical-context-and-costly-methods))
 * This inspection was first added in Rider/ReSharper 2018.2
