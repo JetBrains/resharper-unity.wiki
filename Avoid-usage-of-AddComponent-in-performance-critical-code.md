@@ -1,10 +1,12 @@
-Invocation of `AddComponent` with MonoBehaviour as type parameter is costly, especially in [`performance critical context`](https://github.com/JetBrains/resharper-unity/wiki/Performance-critical-context-and-costly-methods) due to the following reasons: 
-1. Finding the script in the cache by name or generating the cache object
-2. Allocating the required Monobehaviour memory
-3. Messaging and updating components
-4. Running awake code for new script.
+Calling `GameObject.AddComponent` is expensive, especially inside a [_performance critical context_](https://github.com/JetBrains/resharper-unity/wiki/Performance-critical-context-and-costly-methods). Each time a component is added, the following must happen: 
 
-This inspection will highlight invocation of `AddComponent ` method in `performance critical context` with an <kbd>Alt</kbd>+<kbd>Enter</kbd> context action to move the invocation inside `Awake` or `Start` method and introduce private field which will store result of invocation inside class. This field will be substituted instead of each usages of `AddComponent` result
+1. Finding the component's script in the script cache, by name. This might also incur allocations if it's not already cached.
+2. Allocating the memory for the `MonoBehaviour`.
+3. Notifying other attached components that a new component has been added. The attached components can perform actions when a known component is added. The amount of work performed here depends on the number and type of attached components. E.g. a rigid body needs to know if a collider is added.
+4. Running the new component's `Awake` method.
 
-### History:
-* This inspection was first added in Rider/ReSharper 2018.3
+This inspection will highlight calls to `AddComponent` inside a performance critical context. It will also mark the _calling_ method as expensive, and any usages of the calling method will also receive a performance indicator highlight.
+
+The inspection also adds <kbd>Alt</kbd>+<kbd>Enter</kbd> context actions to move the method call to `Start` or `Awake`, introducing a private field to cache the result. Please be aware that this can change the semantics of your code, as the component will be added at a different time.
+
+This inspection was first added in Rider/ReSharper 2018.3
