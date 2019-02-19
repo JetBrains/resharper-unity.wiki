@@ -4,7 +4,7 @@ This inspection will highlight redundant usages of the attribute, and provides a
 
 * It is applied to a field that is not serialised. This can be because the field is declared in a non-Unity type (e.g. does not derive from `MonoBehaviour`) or because the field is not serialised (e.g. `private` or marked with `[NonSerialized]`).
 * The previous name specified in the attribute arguments is the same as the current name of the field. E.g.:
-    ```
+    ```csharp
     // Marked as redundant as the names are the same
     [FormerlySerializedAs("position")]
     public int position;
