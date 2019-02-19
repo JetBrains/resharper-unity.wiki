@@ -2,7 +2,7 @@ The `Camera.main` property returns the first camera that is tagged with `"MainCa
 
 This inspection will add a performance indicator highlight to the `Camera.main` property when it is accessed in a [_performance critical context_](https://github.com/JetBrains/resharper-unity/wiki/Performance-critical-context-and-costly-methods). The inpection also provide context actions via <kbd>Alt</kbd>+<kbd>Enter</kbd> to cache the result in `Awake` or `Start` method.
 
-See the [documentation for `Camera.main`](https://docs.unity3d.com/ScriptReference/Camera-main.html) and also th support document ["Camera.main is slow"](https://support.unity3d.com/hc/en-us/articles/115000227183-Camera-main-is-slow).
+See the [documentation for `Camera.main`](https://docs.unity3d.com/ScriptReference/Camera-main.html) and also the support document ["Camera.main is slow"](https://support.unity3d.com/hc/en-us/articles/115000227183-Camera-main-is-slow).
 
 ### History:
 * This inspection was converted into a performance indicator in Rider/ReSharper 2018.3
