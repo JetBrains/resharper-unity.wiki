@@ -4,7 +4,7 @@ This inspection will warn if the `[FormerlySerializedAs]` attribute is applied t
 [FormerlySerializedAs("value")] public int value1, value2, value3;
 ```
 
-When an attribute is applied to a field declaration that is declaring multiple fields, the attribute is applied to each field, and is the equivalent as:
+When an attribute is applied to a field declaration that is declaring multiple fields, the attribute is applied to each field, and is equivalent to:
 
 ```
 [FormerlySerializedAs("value")] public int value1;
