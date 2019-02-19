@@ -24,4 +24,6 @@ if (Debug.isDebugBuild) {
 
 Another alternative is to create a facade class that uses the [`[Conditional("…")]` attribute](https://docs.microsoft.com/en-us/dotnet/api/system.diagnostics.conditionalattribute) to tell the compiler to remove calls in production builds. See [this post on Unity's Answers forums](https://answers.unity.com/questions/126315/debuglog-in-build.html) for more details.
 
+This inspection will add a performance indicator to all calls to the family of `Debug.Log` methods inside a performance critical context. It will also mark the _calling_ method as expensive, and any usages of the calling method will also receive a performance indicator highlight.
+
 This inspection was first added in Rider/ReSharper 2018.3
