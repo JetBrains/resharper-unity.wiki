@@ -9,6 +9,7 @@ Note that these pages can be navigated to from the <kbd>Alt</kbd>+<kbd>Enter</kb
 
 | Inspection                                                                                          | Default severity      | First introduced |
 |-----------------------------------------------------------------------------------------------------|-----------------------|------------------|
+| [Alternative non-allocating method available](https://github.com/JetBrains/resharper-unity/wiki/Avoid-using-allocating-versions-of-Physics-Raycast-functions) | Warning               | 2018.3           |
 | [[Attribute is redundant when applied to this declaration type]]                                    | Dead code             |                  |
 | [[Camera.main is inefficient in frequently called methods]]                                         | Performance indicator | 2018.2           |
 | [Expensive method invocation](https://github.com/JetBrains/resharper-unity/wiki/Performance-critical-context-and-costly-methods)            | Performance indicator | 2018.3           |
