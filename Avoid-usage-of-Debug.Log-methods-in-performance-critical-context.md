@@ -22,7 +22,7 @@ if (Debug.isDebugBuild) {
 }
 ```
 
-Another alternative is to create a facade class that uses the [`[Conditional("…")]` attribute](https://docs.microsoft.com/en-us/dotnet/api/system.diagnostics.conditionalattribute) to tell the compiler to remove calls in production builds. See [this post on Unity's Answers forums](https://answers.unity.com/questions/126315/debuglog-in-build.html) for more details.
+Another alternative is to create a facade class that uses the [`[Conditional("…")]` attribute](https://docs.microsoft.com/en-us/dotnet/api/system.diagnostics.conditionalattribute) to tell the compiler to remove calls in production builds. See [the answers to this post on Unity's Answers forums](https://answers.unity.com/questions/126315/debuglog-in-build.html) for more details, [especially this answer](http://answers.unity.com/answers/1008283/view.html), which describes the use of the `[Conditional]` attribute.
 
 This inspection will add a performance indicator to all calls to the family of `Debug.Log` methods inside a performance critical context. It will also mark the _calling_ method as expensive, and any usages of the calling method will also receive a performance indicator highlight.
 
