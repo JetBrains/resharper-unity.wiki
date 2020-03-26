@@ -13,7 +13,7 @@ Note that these pages can be navigated to from the <kbd>Alt</kbd>+<kbd>Enter</kb
 | [Accessing multidimensional arrays is inefficient. Use a jagged or one-dimensional array instead](https://github.com/JetBrains/resharper-unity/wiki/Accessing-multidimensional-arrays-is-inefficient) | Performance indicator | 2020.1            |
 | [Alternative non-allocating method available](https://github.com/JetBrains/resharper-unity/wiki/Avoid-using-allocating-versions-of-Physics-Raycast-functions) | Warning               | 2018.3           |
 | [[Attribute is redundant when applied to this declaration type]]                                    | Dead code             |                  |
-| ['base.OnGUI()' will print "No GUI Implemented" in the Unity inspector](https://github.com/JetBrains/resharper-wiki/base-OnGUI-will-print-no-gui-implemented-in-the-Unity-inspector) | Warning               | 2018.3           |
+| ['base.OnGUI()' will print "No GUI Implemented" in the Unity inspector](https://github.com/JetBrains/resharper-unity/wiki/base.OnGUI()-will-print-%22no-GUI-implemented%22-in-the-Unity-inspector) | Warning               | 2018.3           |
 | [[Camera.main is inefficient in frequently called methods]]                                         | Performance indicator | 2018.2           |
 | [Expensive method invocation](https://github.com/JetBrains/resharper-unity/wiki/Performance-critical-context-and-costly-methods)            | Performance indicator | 2018.3           |
 | [Expensive null comparison](https://github.com/JetBrains/resharper-unity/wiki/Avoid-null-comparisons-against-UnityEngine.Object-subclasses) | Performance indicator | 2018.3           |
