@@ -48,7 +48,9 @@ The firewall that can be configured in the Security & Privacy System Preferences
 
 The second firewall is the [PF packet filter](https://manjusri.ucsc.edu/2015/03/10/PF-on-Mac-OS-X/), which has much more flexibility. Unfortunately, the default configuration **can prevent Unity players showing up in Rider's dialog**.
 
-PF is disabled by default, but can be enabled by system components. For example, the application firewall will enable PF when the "Block all incoming connections" or "Enable stealth mode" checkboxes are selected. It is also used by Internet Sharing, and this can cause PF to be enabled even if Internet Sharing is not active# # . You can see if PF is enabled by calling `pfctl -s info` (this requires root permissions, so you will likely need to use `sudo pfctl -s info`).
+PF is disabled by default, but can be enabled by system components. For example, the application firewall will enable PF when the "Block all incoming connections" or "Enable stealth mode" checkboxes are selected. It is also used by Internet Sharing, and this can cause PF to be enabled even if Internet Sharing is not active.
+
+You can see if PF is enabled by calling `pfctl -s info` (this requires root permissions, so you will likely need to use `sudo pfctl -s info`).
 
 PF's enabled status is independent of the application firewall's status. It is not disabled when the application firewall is turned off, and must be controlled separately.
 
