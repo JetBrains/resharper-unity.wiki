@@ -125,7 +125,7 @@ pfctl -d
 pfctl -e -f /etc/pf.conf
 ```
 
-Cloes the "Attach to Unity Players" dialog and reopen, and external players should now be listed.
+Close the "Attach to Unity Players" dialog and reopen, and external players should now be listed.
 
 
 ## Support
