@@ -18,8 +18,8 @@ There are certain criteria that must be met in order to successfully debug a pla
 * IL2CPP based players require Unity 2018.2 or above in order to build a player that supports the Mono debugging protocol.
 * Networked players need to be on the same subnet. E.g. if a desktop has an IP address of `192.168.1.200`, then the player must also have an IP address in the range `192.168.1.x`.
 * Networked players might be blocked due to firewalls. Players will continually broadcast a UDP message during execution, so please make sure that UDP messages are not blocked by firewalls. UDP messages are only broadcast within the current subnet, so make sure that the player is on the same subnet as the desktop machine running Rider.
-* iOS USB debugging should work out of the box on a Mac, but requires iTunes or the Apple Mobile Device Service on Windows. It also requires the iOS support module to be installed as part of the main Unity install.
-* iOS USB device enumeration on an Apple Silicon Mac requires both Unity and Rider to be running in the same architecture. That is, iOS USB devices will only be listed if both Unity and Rider are running natively on Apple Silicon, or are both running under Rosetta. If Rider is a native M1 app and Unity is running under Rosetta, or the other way around, then iOS USB devices will not be enumerated.
+* iOS USB debugging should work out of the box on a Mac and Linux, but requires iTunes or the Apple Mobile Device Service on Windows. It also requires the iOS Build Support module to be installed as part of the main Unity install.
+* iOS USB debugging on Apple Silicon requires Rider 2021.3 or newer. If Rider is run as a native Apple Silicon app, it requires Unity 2021.2 or newer. Rider running as a Rosetta 2 app can work with older versions of Unity.
 * Nintendo Switch developer kits have two network interfaces - wired and wireless. The UDP message is broadcast over the WiFi connection, so please make sure to configure both networks before debugging.
 
 ### Debugging does not show all fields and properties
