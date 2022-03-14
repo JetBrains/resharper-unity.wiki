@@ -4,7 +4,7 @@ Since [Unity 2019.4.9](https://unity3d.com/unity/whats-new/2019.4.9), `Camera.ma
 
 This inspection will add a performance indicator highlight to the `Camera.main` property when it is accessed in a [_performance critical context_](https://github.com/JetBrains/resharper-unity/wiki/Performance-critical-context-and-costly-methods). The inpection also provide context actions via <kbd>Alt</kbd>+<kbd>Enter</kbd> to cache the result in `Awake` or `Start` method.
 
-See the [documentation for `Camera.main`](https://docs.unity3d.com/ScriptReference/Camera-main.html) and also the support document ["Camera.main is slow"](https://support.unity3d.com/hc/en-us/articles/115000227183-Camera-main-is-slow). The [release notes to Unity 2019.4.9](https://unity3d.com/unity/whats-new/2019.4.9) simply state: "Camera.main is much faster to query". [This blog post on performance improvements in Unity 2020.2] includes a section on "Optimised `Camera.main`".
+See the [documentation for `Camera.main`](https://docs.unity3d.com/ScriptReference/Camera-main.html) and also the support document ["Camera.main is slow"](https://support.unity3d.com/hc/en-us/articles/115000227183-Camera-main-is-slow). The [release notes to Unity 2019.4.9](https://unity3d.com/unity/whats-new/2019.4.9) simply state: "Camera.main is much faster to query". [This blog post on performance improvements in Unity 2020.2](https://blog.unity.com/technology/new-performance-improvements-in-unity-2020-2) includes a section on "Optimised `Camera.main`".
 
 ### History:
 * This inspection was converted into a performance indicator in Rider/ReSharper 2018.3
