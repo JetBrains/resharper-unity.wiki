@@ -27,6 +27,12 @@ There are certain criteria that must be met in order to successfully debug a pla
 When debugging a player or device, most debugging features should be available, however, it is possible that not all fields, properties and methods are available, as different platforms have different build requirements. For example, IL2CPP builds will apply code trimming to remove unused code. This might result in the debugger being unable to evaluate certain types or type
 members.
 
+### Didn't find the associated module for the breakpoint
+
+This can happen due to various reasons:
+1. IL2CPP backend can only be debugged via Attach ([issuetracker.unity3d](https://issuetracker.unity3d.com/issues/script-breakpoints-in-rider-dont-trigger-on-il2cpp-builds-with-script-debugging-enabled)). You may want to use env.var. UNITY_GIVE_CHANCE_TO_ATTACH_DEBUGGER=1 to start debugging from the very first frame.
+2. Debug app targeting Apple silicon with Intel UnityEditor ([issue](https://youtrack.jetbrains.com/issue/RIDER-79895/Cannot-debug-Standalone-Unity-Player-with-IL2CPP-backend-if-started-from-Rider))
+
 ## Manual configuration
 
 If Rider is unable to find the player or device and show it in the dialog, it can still be possible to debug the player by entering details manually. The player is using the standard Mono debugging protocol, so requires a simple host address and port to enable debugging. This can be found in the player log, and can be retrieved using something like `logcat` or XCode.
