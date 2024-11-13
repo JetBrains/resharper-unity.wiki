@@ -2,7 +2,7 @@
 
 In Unity projects, pre-commit checks ensure a cleaner, more stable repository by preventing common issues before they enter version control. This page outlines the two main pre-commit checks: detecting unsaved changes in Unity and identifying empty folders with .meta files.
 
-## 1. Unsaved Changes Check
+## Unsaved Changes Check
 
 ### Description
 When committing, Rider communicates with Unity to verify if there are any unsaved changes. If changes are detected, Rider prompts the user with a dialog.
@@ -13,7 +13,7 @@ This check prevents unintended issues caused by unsaved changes in Unity that co
 ### How It Works
 When a commit attempt is made, Rider queries Unity for any unsaved modifications. If Unity reports unsaved changes, Rider displays a dialog, encouraging users to save their work before proceeding.
 
-## 2. Empty Folder with .meta File Check
+## Empty Folder with .meta File Check
 Description
 Unity automatically generates a .meta file for each new folder, even if the folder is empty. This check detects any .meta files for empty folders when committing and prompts the user with an alert.
 
